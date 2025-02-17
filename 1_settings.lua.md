@@ -1,3 +1,3 @@
-Creates a new `settings` table and loads `.settings` for each spawned program.
+Creates a new `settings` library and loads `.settings` separately for each spawned program.
 
 Implementation copied from CraftOS' bios
