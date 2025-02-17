@@ -5,7 +5,7 @@ Patches have access to addEnvPatch and addProgramMeta as part of their environme
 where `fn` is a function taking 3 arguments.
 1. Freshly spawned Program's environment.
 2. Spawned Program's internal metadata table.
-3. Arguments table the Program was spawned with. (can be modified)
+3. Arguments table for the Program. (can be modified)
 
 `fn` will be called when a new program is spawned via `os.spawn`, `shell.openTab`, or `multishell.launch`
 
