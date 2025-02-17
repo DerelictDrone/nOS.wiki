@@ -16,7 +16,13 @@ Directories can also be symbolically linked, as long as they contain a path to a
 
 Provides:
 
-`fs.getSymRef(filename)`
+`fs.getSymRef(filename)` a function taking one arg and returning one value
+1. File path
+
+Returns:
+1. File path after checking all directories or files for symbolic links
+
+Not necessary unless you turn off bPreferSymbols
 
 `fs.getSymRefLiteral(filename)`
 
@@ -27,3 +33,6 @@ Provides:
 
 Returns:
 1. Whether or not fs will prefer symbolic links over original files
+
+Note:
+Symbolic link files are hidden from list / find
