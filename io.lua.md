@@ -9,7 +9,9 @@ Readable pipes returned via the pipes table will not be readable but allow forki
 Internal Program Metadata:
 
 `pipes`: Table containing the internal pipes of the program, numerically ordered same as pipes_ext
+
 `pipes_ext`: Table copied for returning `pipes` for Program Metadata
+
 `pipe_meta`: Metatable for pipes within the context of this program (for typematching with io's libraries)
 
 Provides:
