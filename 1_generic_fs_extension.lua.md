@@ -1,6 +1,7 @@
 Modifies the environment's fs lib with helper functions
 
 Provides:
+
 `fs.splitPath(path)` a function taking 1 arg and returning 1 value.
 1. String of the path to split up
 
