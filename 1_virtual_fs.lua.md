@@ -1,5 +1,9 @@
 Modifies the environment's fs lib to allow support for virtual / custom file handlers.
 
+Internal Program Metadata:
+
+`local_mounts`: Filesystem object for program's mounts. Indexes the global_mounts table as a backup but can never write new files or directories to it.
+
 Provides:
 
 `fs.getLocalMounts()` a function returning 1 value
