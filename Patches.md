@@ -1,4 +1,5 @@
 Patches are loaded in alphabetical order from `.os/patches/*.lua`
+
 Patches have access to addEnvPatch and addProgramMeta as part of their environment.
 
 `addEnvPatch(fn)`
