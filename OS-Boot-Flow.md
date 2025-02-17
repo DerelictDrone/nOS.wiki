@@ -1,7 +1,7 @@
 The flow from start to finish on entering nOS is thus:
 
-1. CraftOS Boots
-2. CraftOS Loads Shell
+1. CraftOS boots
+2. CraftOS loads Shell
 3. Shell loads startup.lua
 4. startup.lua prompts user input for 5 seconds before replacing os.shutdown with a Bootloader for nOS and queues a terminate event, terminating Shell
 5. CraftOS attempts to run os.shutdown before exiting
