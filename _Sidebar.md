@@ -12,7 +12,7 @@
 
 * [0_load.lua](0_load.lua)
 * [1_generic_fs_extension.lua](1_generic_fs_extension.lua)
-* [1_settings.lua](1_generic_fs_extension.lua)
+* [1_settings.lua](1_settings.lua)
 * [1_virtual_fs.lua](1_virtual_fs.lua)
 * [1_sym_fs.lua](1_sym_fs.lua)
 * [1_variable_path_fs.lua](1_variable_path_fs.lua)
