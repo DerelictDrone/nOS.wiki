@@ -1,0 +1,1 @@
+Changes the `read()` implementation to one that flickers slightly less under the `nostalgia.lua` and `std_read.lua`/`io.lua` pipe system
