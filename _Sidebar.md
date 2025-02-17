@@ -19,6 +19,16 @@
 * [router_api.lua](router_api.lua)
 * [std_read.lua](std_read.lua)
 ***
-
+## Modules (in load order)
+* [routing.lua](routing.lua)
+* [peripheral_server.lua](peripheral_server.lua)
+* [nostalgia.lua](nostalgia.lua)
+* [shell.lua](shell.lua)
+***
 ## API Changes
-
+* [fs](fs)
+* [io](io)
+* [os](os)
+* [multishell](multishell)
+* [shell](shell)
+* [rednet](rednet)
