@@ -8,6 +8,8 @@
 
 ## Patches (in load order)
 <details>
+<summary></summary>
+
 * [0_load.lua](0_load.lua)
 * [1_generic_fs_extension.lua](1_generic_fs_extension.lua)
 * [1_settings.lua](1_generic_fs_extension.lua)
@@ -25,6 +27,8 @@
 
 ## Modules (in load order)
 <details>
+<summary></summary>
+
 * [routing.lua](routing.lua)
 * [peripheral_server.lua](peripheral_server.lua)
 * [nostalgia.lua](nostalgia.lua)
@@ -36,6 +40,8 @@
 ## API Changes
 
 <details>
+<summary></summary>
+
 * [fs](fs)
 * [io](io)
 * [os](os)
