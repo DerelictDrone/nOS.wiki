@@ -1,7 +1,7 @@
-Manages windows, provides an implementation of multishell
+Manages windows and input events, provides an implementation of multishell.
 
 Requires:
-`std_read.lua`
+`std_read.lua` - Without this all input events will fail.
 
 Blocks events:
 * char
@@ -23,6 +23,7 @@ Breaking Changes:
 * Multishell now uses PID numbers for set/get focus
 * Multishell launch is replaced with os.spawn
 * Terminals are 1 shorter than usual to fit the top bar, Mouse Events are translated downward by one to reflect this
+* Holding a local reference to term before calling any functions in term will lose performance, because on first term function call the real term object will be placed into your environment, the fake one installs the real one, enables window for this program, and then calls the function in the real term.
 
 Provides:
 
