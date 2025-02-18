@@ -1,0 +1,1 @@
+Provides any connected peripherals to other computers that request them automatically.
