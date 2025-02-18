@@ -22,6 +22,7 @@ Bindings:
 Breaking Changes:
 * Multishell now uses PID numbers for set/get focus
 * Multishell launch is replaced with os.spawn
+* Terminals are 1 shorter than usual to fit the top bar, Mouse Events are translated downward by one to reflect this
 
 Provides:
 
