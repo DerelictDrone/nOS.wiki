@@ -43,4 +43,63 @@ Internal listener that converts `modem_message` events to the requisite `router_
 
 Wrapper around `router:listen()` for use in parallel or passing to other callers
 
-(RETURN TO THIS LATER)
+`router:keepAliveListen()` a function taking no args
+
+Responds to any expected keepalive messages automatically, requires `router.listener()` to be active
+
+`router.keepAliveResponder()` a function taking no args
+
+Wrapper around `router.keepAliveListen` for use in parallel or passing to other callers
+
+`router:keepAliveSend()` a function taking no args
+
+Manages any targets for keepalives, sending keepalive packets to them at `router.keepalive_delay` intervals
+
+`router.keepAliveSender()` a function taking no args
+
+Wrapper around `router:keepAliveSend` for use in parallel or passing to other callers
+
+`router:expectKeepAlivesFrom(netname,identifier)` a function taking two args and returning one value
+
+1. Name of host to expect keepalive packets from
+2. String Identifier for this listener
+
+Returns:
+1. Final identifier name (one will be generated for you if identifier is not passed)
+
+`router:stopExpectingKeepAlivesFrom(name,identifier)` a function taking two args
+
+1. Name of host to stop expecting keepalive packets from
+2. String Identifier for the listener to remove
+
+
+`router:sendKeepAlivesTo(netname,identifier)` a function taking two args and returning one value
+
+1. Name of host to send keepalive packets to
+2. String Identifier for this sender
+
+Returns:
+1. Final identifier name (one will be generated for you if identifier is not passed)
+
+`router:stopSendingKeepAlivesTo(name,identifier)` a function taking two args
+
+1. Name of host to stop sending keepalive packets to
+2. String Identifier for the sender to remove
+
+`router.tcp:createTCPConnection(target,port,ttl)` a function taking three args and returning two values
+
+1. Hostname of target
+2. Port of target
+3. Time to live for packets
+
+Returns:
+1. Readable pipe
+2. Writable pipe
+
+Does not work yet
+
+`router.tcp:listenForTCP(ports)` a function taking one arg
+
+1. Numeric Indexed Table of ports to ask for router
+
+Empty function right now, does nothing
