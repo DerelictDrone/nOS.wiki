@@ -1,0 +1,1 @@
+Turns off setAllPathsAbsolute, destroys reference to nOSModule and then runs `rom/programs/shell.lua` by default
