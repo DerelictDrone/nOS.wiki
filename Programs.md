@@ -11,7 +11,7 @@ By default, Program tables contain the following:
 * `env`: The environment of the program, modifying this will affect non-local variables for the program
 * `startTime`: The value from `os.clock()` (the uptime of the computer) at spawn
 * `listeners`: A Numeric Indexed Table of event names this program is listening for. Starts populated with `"NOS_no_filter"`
-* `onExit`: A Numeric Indexed Table of functions taking this `Program` to call upon program death.
+* `onExit`: A Numeric Indexed Table of functions taking this `Program` to call upon cleanup from death.
 * `coroutine`: Not available during `patchEnv`, the raw coroutine of this program.
 
 Program tables may also contain as part of nOS:
