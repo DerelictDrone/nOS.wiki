@@ -1,6 +1,7 @@
 Adds a networking replacement for rednet.
 
 Provides:
+
 `os.makeRoute(modemside, [name])` a function taking one arg, and one optional arg, returns one value
 
 1. Modem side, or wrapped peripheral of modem
